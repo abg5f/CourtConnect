@@ -1,0 +1,29 @@
+:root {
+  --brand:        #2D6A4F;
+  --brand-hover:  #235840;
+  --accent:       #F0C040;
+  --accent-soft:  #FDF6D8;
+  --bg:           #F8FBF9;
+  --surface:      #EFF5F2;
+  --card:         #ffffff;
+  --border:       #D8E8DF;
+  --border-soft:  #EAF2EE;
+
+  --text:         #0E1F16;
+  --text-2:       #3A5244;
+  --label:        #5A7A6A;
+  --muted:        #8BA898;
+  --faint:        #C4D8CE;
+
+  --success:      #059669;
+  --danger:       #DC2626;
+  --danger-soft:  #FEE2E2;
+
+  --r-pill:   99px;
+  --r-card:   16px;
+  --r-sheet:  24px;
+  --r-input:  12px;
+
+  --shadow-card:  0 1px 4px rgba(0,0,0,0.06);
+  --shadow-sheet: 0 -8px 40px rgba(0,0,0,0.18);
+}
